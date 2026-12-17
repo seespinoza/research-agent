@@ -7,7 +7,7 @@ description: Build the weekly AI/ML digest from arXiv cs.AI, Hugging Face papers
 1. **Taste.** Read the last 4 notes in `Research/Digests`. Ticked items are likes. With no likes yet, judge on general importance.
 2. **Collect.** Run `python3 scripts/fetch.py collect --days 7`. Keep any WARNING text for the digest.
 3. **Anthropic.** Fetch https://www.anthropic.com/research/ and take everything from the last 7 days, from every team, including links under `/engineering`, `/science` and `/institute`. If the page fails, record that.
-4. **Title pass.** Read all of `data/titles.tsv`, in chunks if needed. Shortlist about 100. When unsure, keep it. Always keep papers with Hugging Face upvotes in the top 20. Upvotes measure popularity, not quality, so at least a third of the shortlist should have none.
+4. **Title pass.** Read all of `data/titles.tsv`, in chunks if needed. Shortlist about 150. When unsure, keep it. Always keep papers with Hugging Face upvotes in the top 20. Upvotes measure popularity, not quality, so at least a third of the shortlist should have none.
 5. **Abstract pass.** Run `python3 scripts/fetch.py abstracts ID ID ...` in batches of 25. Score each 1-5 on: new idea, strength of evidence, likely influence, similarity to likes.
 6. **Pick the deep reads** (count in CLAUDE.md). Include at least one wildcard outside his usual topics, and at least one Anthropic item if there is a substantive one. Skip anything that already has a note in `Research/Papers`.
 7. **Deep-read** each one with the `deep-read` skill, one at a time. Finish each note before starting the next, so an interrupted run still leaves usable notes.
