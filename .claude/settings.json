@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": ["Bash(python3 scripts/fetch.py *)"],
+    "deny": [
+      "mcp__Obsidian_MCP__delete_note",
+      "mcp__Obsidian_MCP__update_note",
+      "mcp__claude_ai_Obsidian_MCP__delete_note",
+      "mcp__claude_ai_Obsidian_MCP__update_note"
+    ]
+  }
+}
