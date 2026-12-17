@@ -31,9 +31,12 @@ abstracts_read: <n>
 The 1-2 papers most worth his own time, and which sections to read.
 
 ## Also seen
+Runners-up, highest score first.
 - [ ] [Title](link): under 15 words
 
 Tick anything you liked. It shapes next week's picks.
 ```
 
-Check before finishing: every wikilink matches a note you created, every link has a real ID, and the counts match the fetcher output.
+**Also seen** is the runners-up list: the next highest-scoring items from the abstract pass that were not deep-read, up to the "Also seen" count in CLAUDE.md, highest score first. Include Anthropic items that were not deep-read. If fewer items were scored, list them all and say so; do not pad with title-only picks.
+
+Check before finishing: every wikilink matches a note you created, every link has a real ID, the counts match the fetcher output, and "Also seen" has the count from CLAUDE.md unless fewer items were scored.

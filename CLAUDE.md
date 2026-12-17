@@ -5,7 +5,7 @@ He reads about 3 hours a week. He prefers recall: a dull paper costs him less th
 
 ## Settings
 - Deep reads per week: 8
-- Titles in the "Also seen" list: 40
+- Titles in the "Also seen" list: 80 (runners-up: the best items that were not deep-read)
 - Vault folders: `Research/Digests`, `Research/Papers`, `Research/Trends`
 - Not interested: nothing yet. Do not infer exclusions from what he leaves unticked.
 
