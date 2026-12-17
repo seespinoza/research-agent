@@ -17,10 +17,13 @@ published: YYYY-MM-DD
 source: <url>
 read: full
 topics: [1-3 from the list below]
+work: <new-method, application, or no; see Work-related in CLAUDE.md>
 code: <url or none>
 added: YYYY-MM-DD
 ---
 #### Core idea
+#### Background
+Only if the paper is on one of his Learning topics in CLAUDE.md: explain the basics it relies on, in plain terms. Otherwise leave this heading out.
 #### How it works
 #### Key results
 Numbers with their baseline and setting.
@@ -30,8 +33,10 @@ Weak baselines, narrow benchmarks, missing ablations, and who funded or ran it.
 One testable prediction about whether this will matter in 3 months.
 #### Connections
 - [[Existing note]]: the specific relationship
+#### For his work
+Only if `work` is not `no`: how this could apply to transmission planning, and what it would take to try. Otherwise leave this heading out.
 #### Worth reading yourself?
-Yes or no, and which sections.
+Yes or no, and which sections, judged against his Interests in CLAUDE.md.
 ```
 
-Topics: agents, reasoning, rag-retrieval, evals, training, post-training, interpretability, alignment-safety, multimodal, efficiency, data, robotics, ai-for-science, economics-society, theory. If none fits, use `other`.
+Topics: agents, multi-agent, reasoning, rag-retrieval, embeddings, evals, training, post-training, interpretability, alignment-safety, multimodal, small-models, world-models, efficiency, data, robotics, engineering-power, ai-for-science, economics-society, theory. If none fits, use `other`.

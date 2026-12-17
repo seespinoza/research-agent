@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic half of the research agent. Standard library only.
 
-  fetch.py collect [--days 7]   gather arXiv cs.AI + Hugging Face papers
+  fetch.py collect [--days 7]   gather arXiv (ARXIV_CATS) + Hugging Face papers
   fetch.py abstracts ID [ID..]  print abstracts for shortlisted papers
   fetch.py text ID              save one paper's full text (PDF if no HTML)
 """
@@ -18,6 +18,9 @@ ARXIV_WEB = os.getenv("RA_ARXIV_WEB", "https://arxiv.org")
 HF_API = os.getenv("RA_HF_API", "https://huggingface.co/api/daily_papers")
 DELAY = float(os.getenv("RA_DELAY", "3"))  # arXiv asks for 1 request per 3 s
 PAGE = 500
+# cs.AI plus language, retrieval, multi-agent, ML, vision, systems/power, graphics/CAD, engineering
+ARXIV_CATS = os.getenv("RA_ARXIV_CATS",
+                       "cs.AI cs.CL cs.IR cs.MA cs.LG cs.CV eess.SY cs.GR cs.CE").split()
 NS = {"a": "http://www.w3.org/2005/Atom",
       "o": "http://a9.com/-/spec/opensearch/1.1/",
       "x": "http://arxiv.org/schemas/atom"}
@@ -69,7 +72,8 @@ def parse_arxiv(xml):
 
 
 def fetch_arxiv(start, end):
-    q = f"cat:cs.AI AND submittedDate:[{start:%Y%m%d%H%M} TO {end:%Y%m%d%H%M}]"
+    cats = " OR ".join(f"cat:{c}" for c in ARXIV_CATS)
+    q = f"({cats}) AND submittedDate:[{start:%Y%m%d%H%M} TO {end:%Y%m%d%H%M}]"
     out, offset, total, empties = [], 0, None, 0
     while total is None or offset < total:
         url = ARXIV_API + "?" + urllib.parse.urlencode({
